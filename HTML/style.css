@@ -1,0 +1,591 @@
+/*--------GENERAL BODY---------*/
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all 0.5s ease;
+    cursor: context-menu;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: rgb(247, 244, 244);
+}
+
+/*--------- Navigation Bar----------*/
+nav {
+    display: flex;
+    flex: 1;
+    position: absolute;
+    top: 3%;
+    right: 10%;
+}
+
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+    cursor: pointer;
+    font-size:large;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 5px 5px;
+    display: flex;
+    flex: 1;
+    margin: 5%;
+    transition: 1s;
+   
+}
+
+nav a:hover {  
+    display: flex;
+    flex-basis: 31%;
+    transition: 0.5s;
+    border-radius: 20px;
+    padding: 5px 5px;
+    border: 2px #fff solid;
+
+}
+
+/*-----First Section------*/
+section {
+    background-size: cover;
+    height: 100%;
+    display: flex;
+    padding: 0;
+}
+
+.form {
+    background: url(IMAGES/Services.jpg) no-repeat center;
+    background-size: cover;
+    width: 100%;
+    height: 800px;
+    padding: 0;
+    margin: 0;
+}
+
+
+.form h3 {
+    display: flex;
+    flex: 1;
+    position: relative;
+    color: #fff;
+    margin: 1px;
+    padding: 20px;
+    font-size: 2rem;
+    font-family:'Times New Roman', Times, serif;
+    transition: 1s;
+}
+
+
+.text {
+    text-align: center;
+    color: #fff;
+    justify-self: center;
+    margin-top: 200px;
+    font-size: 40px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 
+    'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 600;
+}
+
+.text a { 
+    margin-top: 100px;
+    text-decoration: none;
+    color: #fff;
+    border: 1px;
+    background-color: rgb(167, 165, 165);
+    font-size: 15px;
+    border: 1px #fff solid;
+    padding:  10px;
+    margin: 3%;
+    cursor: pointer;
+}
+
+.text a:hover{
+    background-color: rgb(167, 165, 165);
+    transition: 0.5s;
+    color: #0a0a0a;
+    border: 0;
+}
+
+.text p {
+    color: rgb(230, 218, 218);
+    font-size: 25px;
+    margin-top: 15px;
+}
+
+.text h1 {
+    font-family: 'Times New Roman', Times, serif;
+    transition: 1.5s;
+}
+
+/*------Second Section-------*/
+.section {
+    display: flex;
+    flex: 1;
+    text-align: center;
+    justify-self: center;
+    margin-top: 80px;
+    padding-bottom: 50px;
+    justify-content: space-between;
+    margin-bottom: 5%;
+    cursor: pointer;
+    margin-top: 1;
+}
+
+
+.section p {
+    color: rgb(36, 34, 34);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+.section h1 {
+    font-weight: 600;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 50px;
+    transition: 1s;
+}
+
+.services img {
+    width: 100%;
+    border-radius: 10px;
+    padding: 0;
+    margin: 0;
+    top: 0;
+}
+
+.services {
+    margin-top: 100px;
+    display: flex;
+    flex: 1;
+    left: 0;
+    position: absolute;
+    justify-content: center;
+    box-sizing: border-box;
+    background: transparent;
+    background-size: cover;
+    transition: all 1s ease ;
+}
+
+/*-------Third Secition-------*/
+.section-2 {
+    margin-top: 50%;
+    display: flex;
+    flex: 1;
+    left: 0;
+    position: absolute;
+    justify-content: center;
+    box-sizing: border-box;
+    background: transparent;
+    background-size: cover;
+    transition: all 1s ease ;
+    margin-bottom: -50%;
+}
+
+.services-2 {
+    margin-top: 700px;
+    display: flex;
+    flex: 1;
+    left: 0;
+    position: absolute; 
+    justify-content: center;
+    box-sizing: border-box;
+    background: transparent;
+    background-size: cover;
+    transition: all 1s ease ;
+}
+
+.services-2 .img-2 {
+    width: 100%;
+    border-radius: 10px;
+    padding: 0;
+    margin: 0;
+    top: 0;
+}
+
+.row {    
+    border-radius: 10px;
+    padding: 15px;
+    text-align: left;
+    margin: 3%;
+    justify-content: center;
+    margin-bottom: -100px;
+    
+}
+
+.row:hover { 
+    transition: all 0.5s ease;
+    box-shadow: 0 0px 3px;
+    
+}
+
+.row p {
+    margin-top: 5%;
+}
+
+.button-2 {   
+    position: absolute;
+    margin-top: 700px;
+    width: 30%;
+    text-align: center;
+    text-decoration: none;
+    color: #0a0a0a;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    padding: 10px;
+    margin-bottom: -100px;
+}
+
+hr {
+    margin-top: 1350px;
+    display: flex;
+    flex: 1;
+}
+
+.hr-2 {
+    margin-top: 35%;
+}
+
+.hr-3 {
+    margin-top: 100px;
+}
+
+
+.button-2:hover {
+    background-color: gray;
+    color: #fff;
+    transition: 0.5s;
+}
+
+
+/*-------FOOTER--------*/
+
+footer {
+    color: #fff;
+    margin-top: 0;
+    width: 100%;
+    height: 200px;
+    padding: 25px; 
+    background:transparent;
+    background: #021a50;
+    margin-bottom: -50px;
+}
+
+footer p {
+    text-align: center;
+    justify-self: center;
+    font-family: Times 'Times New Roman';
+    font-weight: 300;
+    display: flex;   
+}
+
+footer a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+    margin: 80px;
+    font-weight: 400;
+    font-family: 'Times New Roman', Times, serif;
+    cursor: pointer;
+    margin-top: 50px;
+    flex-direction: column;
+    justify-self: center;
+}
+
+footer div {
+    justify-content: space-between;
+    display: flex;
+    justify-content: center;
+}
+
+
+
+/*---------SERVICES--------*/
+
+.body {
+    background-color: rgb(202, 195, 195);
+    margin: 10px;
+}
+
+.header {
+    border-bottom: 3px #0a0a0a solid;
+    display: flex;
+    margin-top: 5%;
+}
+
+.header h1 {
+    top: 0;
+    display: flex;
+}
+
+
+/*-----------SECTION-6----------*/
+.custormers {
+    text-align: center;
+    height: 500%;
+}
+
+.services-nav {
+    margin-top: 0;
+    background: url(IMAGES/Comment-Background.jpg);
+    justify-content: space-between;
+    width: 150%;
+    height: 1100px;
+    cursor: pointer;
+    text-align: left;
+    left: 0;
+    padding: 25px;
+    transition: all 1s ease;
+}
+
+.name {
+    margin-top: 10%;
+}
+
+.services-nav p {
+    margin-top: 25px;
+    cursor: pointer;
+}
+
+.services-nav img {
+    width: 50px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.comment-input {
+    display: flex;
+    padding: 10px 25px;
+    margin-top: 0;
+    border: 1px #818080 solid;
+    height: 105px;
+    background: url(IMAGES/Comment-Background.jpg);   
+}
+
+.comment-input i {
+    color: #0a0a0a;
+    background: red;
+    width: 100px;
+    display: flex;
+    flex: 1;
+}
+
+.comment-input input {
+    margin-left: 0.4%;
+    margin-top: 2.8%;
+    width: 500px;
+    height: 33px;
+    border-radius: 5px;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 0;
+    box-shadow: 0 2px 5px;
+    font-size: large;
+    font-family: Arial;
+    font-weight: 500;
+}
+
+.comment-input label {
+    display: flex;
+    margin-top: 3%;
+    margin-bottom: 10%;
+    font-size: x-large;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 500;
+    color: #fff;
+}
+
+.comment-input button {
+    background: transparent;
+    color: #fff;
+    border: 1;
+    padding: 5px 10px;
+    font-size: x-large;
+    font-family: Arial;
+    font-weight: 500;
+    border-radius: 10px;
+    width: 200px;
+    height: 45px;
+    margin: 2.5%;
+    margin-left: 0.2%;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.comment-input button:hover {
+    background: rgb(5, 112, 28);
+    color: #fff;
+    transition: 0.2s;
+}
+
+.john {
+    border: 0;
+    background: url(IMAGES/Comment-Background.jpg);
+    padding: 15px 20px;
+    border-radius: 20px;
+    box-sizing: border-box;
+    box-shadow: 0 5px 10px;
+    border: 1px #fff solid;
+    cursor: pointer;
+}
+
+.john p {
+    border: 1px #a8a4a4 solid;
+    padding: 5px 20px;
+    color: #fff;
+    border-radius: 10px;
+    font-size: 13px ;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    width: 500px;
+}
+
+
+.john h4 {
+    color: #fff;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.john p:hover {
+    box-sizing: border-box;
+    box-shadow: 0 2px 8px;
+    transition: 0.2s;
+}
+
+.name {
+    margin-top: 5px;
+    border: 0;
+    background: url(IMAGES/Comment-Background.jpg);
+    padding: 15px 20px;
+    border-radius: 20px;
+    box-sizing: border-box;
+    box-shadow: 0 5px 10px;
+    border: 1px #a8a4a4 solid;
+    cursor: pointer;
+}
+
+.name h4 {
+    color: #fff;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.name p {
+    border: 1px #fff solid;
+    padding: 5px 20px;
+    color: #fff;
+    border-radius: 10px;
+    font-size: 13px ;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    width: 500px;
+}
+
+.name p:hover {
+    box-sizing: border-box;
+    box-shadow: 0 2px 8px;
+    transition: 0.2s;
+}
+
+hr {
+    height: 10px;
+}
+
+/*-------MEDIA---------*/
+
+@media(max-width:700px) {
+
+    nav {
+        display: flex;
+        flex: 1;
+        margin-right: 50px;
+    }
+
+    nav a {
+        display: flex;
+        flex: 1;
+        font-size: 15px;
+        margin-top: 0;
+        margin: 0;
+    }
+
+    .form h3 {
+        display: flex;
+        flex: 1;
+        font-size: 13px;
+        left: 10%;
+    }
+
+    .text {
+        font-size: 13px;
+        margin-right: 50px;
+        text-align: center;
+        margin-left: 10%;
+    }
+
+    .text h1 {
+        font-size: 31px;
+    }
+
+     .section .services {       
+        width: 100px;
+        justify-self: center;
+        justify-content: space-between;
+        margin: 5px;
+    }
+
+    .services-col p {
+        font-size: 5px;
+        color: #0a0a0a;
+        font-family: 'Times New Roman', Times, serif;
+        text-align: left;  
+    }
+
+    .services-col .p-2 {
+        font-size: 5px;
+        color: #0a0a0a;
+        font-family: 'Times New Roman', Times, serif;
+        text-align: left;
+    }
+
+    .services {
+        width: 10px;
+    }
+
+    .Services-1 h1 {
+        font-size: 25px;
+        margin-top: -50px;
+    }
+
+
+
+    .services p {
+        font-size: px;
+    }
+
+    .text a {
+        flex: 1;
+        display: flex;
+        font-size: 12px;
+        margin-top: 20px;
+        padding-left: 25px;
+        text-align: center;
+        width: 149px;
+        justify-self: center;
+        font-weight: 600;
+        height: 25px;
+        padding: 5px 5px;
+    }
+
+    .text p {
+        color: #fffcfc;
+        font-size: 12px;
+      
+    }
+
+}
